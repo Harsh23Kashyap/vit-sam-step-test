@@ -1,0 +1,134 @@
+{
+ "summary": "results/runs/baseline-dev1/summary.json",
+ "summary_sha256": "e683c3dd6a8cf85f416253d5820ffb42dbf6089b440ce13912995674a2a568eb",
+ "values": {
+  "sam_b16 imagenet-v2": {
+   "n": 500,
+   "correct": 331,
+   "top1": 0.662,
+   "wilson_95": [
+    0.619442737692385,
+    0.7020869759593986
+   ],
+   "widened": [
+    0.604442737692385,
+    0.7170869759593986
+   ],
+   "reported": 0.675,
+   "pass": true
+  },
+  "sam_b32 imagenet-v2": {
+   "n": 500,
+   "correct": 299,
+   "top1": 0.598,
+   "wilson_95": [
+    0.5544343692487097,
+    0.640071259997431
+   ],
+   "widened": [
+    0.5394343692487097,
+    0.655071259997431
+   ],
+   "reported": 0.6,
+   "pass": true
+  },
+  "sam_b16 imagenet-r 1000-way": {
+   "n": 1000,
+   "correct": 283,
+   "top1": 0.283,
+   "wilson_95": [
+    0.255952440782032,
+    0.3117083724267991
+   ],
+   "widened": [
+    0.24095244078203198,
+    0.3267083724267991
+   ],
+   "reported": 0.264,
+   "pass": true
+  },
+  "sam_b16 imagenet-r 200-class": {
+   "n": 1000,
+   "correct": 416,
+   "top1": 0.416,
+   "wilson_95": [
+    0.385828967386445,
+    0.4468139280492315
+   ],
+   "widened": [
+    0.370828967386445,
+    0.4618139280492315
+   ],
+   "reported": 0.264,
+   "pass": false
+  },
+  "sam_b32 imagenet-r 1000-way": {
+   "n": 1000,
+   "correct": 250,
+   "top1": 0.25,
+   "wilson_95": [
+    0.22415309878784354,
+    0.2777602804850034
+   ],
+   "widened": [
+    0.20915309878784355,
+    0.2927602804850034
+   ],
+   "reported": 0.24,
+   "pass": true
+  },
+  "sam_b32 imagenet-r 200-class": {
+   "n": 1000,
+   "correct": 362,
+   "top1": 0.362,
+   "wilson_95": [
+    0.33279441264206083,
+    0.39226177271655066
+   ],
+   "widened": [
+    0.3177944126420608,
+    0.4072617727165507
+   ],
+   "reported": 0.24,
+   "pass": false
+  }
+ },
+ "imagenet_r_both_pass": {
+  "1000-way": true,
+  "200-class": false
+ },
+ "imagenet_r_scoring_adopted": [
+  "1000-way"
+ ],
+ "v2_ordering": {
+  "n": 500,
+  "difference": 0.064,
+  "ci_95": [
+   0.0362674847704738,
+   0.0917325152295262
+  ],
+  "discordant": 52,
+  "pass": true
+ },
+ "imagenet_r_ordering_reported_not_tested": {
+  "1000-way": {
+   "n": 1000,
+   "difference": 0.033,
+   "ci_95": [
+    0.013996938105590686,
+    0.052003061894409314
+   ],
+   "discordant": 95
+  },
+  "200-class": {
+   "n": 1000,
+   "difference": 0.054,
+   "ci_95": [
+    0.03224464616776361,
+    0.07575535383223639
+   ],
+   "discordant": 126
+  }
+ },
+ "baseline_pass": true
+}

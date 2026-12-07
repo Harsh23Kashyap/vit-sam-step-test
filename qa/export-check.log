@@ -1,0 +1,4 @@
+$ python3 website/tools/check_export.py "qa/exports/vit-sam-step-case-01c2ca82f3.json"
+exit 0
+export check PASS (1 case(s))
+

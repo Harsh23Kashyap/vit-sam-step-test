@@ -1,0 +1,9 @@
+{
+ "slug": "vit-sam-step-test",
+ "institution": "Boston University",
+ "area": "computer vision: sharpness-aware training of vision transformers under weight steps",
+ "accent": "#815e56",
+ "type_pairing": "Rockwell headings / Lucida Grande text and controls / Menlo figures and file ids (system stacks)",
+ "archetype": "test sheet split: question, the paper's result, our finding and the random-step control beside one saved image's six-tile load record, then the paper half beside our half under setting-named headings, then a load bench with two 1,000-tile survival plates, a condition switch, a case list, an evidence sheet, a three-frame playback and export, then closed disclosures",
+ "signature": "survival plates: each of the 1,000 held-out images is one square tile, inked while the model still names it, rust with a cut where the step broke it, hollow where the model was already wrong"
+}

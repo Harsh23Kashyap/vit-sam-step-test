@@ -1,0 +1,7 @@
+start 2026-12-02T05:49:28+0530
+{"bench": "imagenet-v2", "archive_bytes": 1264079360, "archive_sha256": "f0c37fdf925916b19ea1323cd9a2208cdb6959ba2c32eef2a7fc393835c9ca7c", "members": 10000, "prefiltered": 2102}
+real 1808.03
+user 6.76
+sys 8.41
+exit 0
+end 2026-12-02T06:19:36+0530

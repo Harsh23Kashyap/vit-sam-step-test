@@ -1,0 +1,4 @@
+{"model": "sam_b16", "bench": "imagenet-v2", "n": 500, "top1_1000": 0.662, "t": 1796174082.147}
+{"model": "sam_b16", "bench": "imagenet-r", "n": 1000, "top1_1000": 0.283, "masked_classes": 200, "top1_masked": 0.416, "t": 1796174133.551}
+{"model": "sam_b32", "bench": "imagenet-v2", "n": 500, "top1_1000": 0.598, "t": 1796174144.105}
+{"model": "sam_b32", "bench": "imagenet-r", "n": 1000, "top1_1000": 0.25, "masked_classes": 200, "top1_masked": 0.362, "t": 1796174166.194}

@@ -1,0 +1,329 @@
+{
+ "label": "separately implemented local validation",
+ "validator": "validate/validate_extension.py",
+ "inputs": {
+  "results/runs/extension-eval1/summary.json": "2070b79d1accc6140427747d132fe2ebf42dda05e0de82f468c432601c8b937b",
+  "results/runs/extension-eval1/progress.jsonl": "8b0d28e69bd5a705f13c5b12a93d24ab08da418615d68772888d191f79e95995",
+  "results/runs/extension-eval1/receipt.json.gz": "35f508d2ed8e74906765230394aa4c2b5be5c701f95d7cac3ed5a1dd6fc46a50",
+  "results/extension-run.json": "b549b0d453f82b790c7cc3b9a49b7d4da57149167587a95965c22e59fbdf0e92",
+  "results/data-imagenet-v2.json": "8a863768eeb2cb52dcaa359723a6fe5dc241a134d9dad7ca3bb983218b9b0545",
+  "results/data-imagenet-r.json": "a634348e8d37e6729f2e2f3520ee4e0c78d8537c93d15213a23658aa4ecb5470",
+  "results/freeze.json": "62313b41e32a0e1ac2c287b8b2908f9a92f89b38b99d5be2837df6fd71581c69",
+  "results/runs/baseline-dev1/summary.json": "e683c3dd6a8cf85f416253d5820ffb42dbf6089b440ce13912995674a2a568eb",
+  "results/baseline-verdict.json": "db149f507b446c4f9b9d91d5f7bd470549c8c1379b5977ad507e20ed7617c5da"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "hash: run outputs match results/extension-run.json",
+   "ok": true,
+   "detail": "3 of 3 output digests match"
+  },
+  {
+   "name": "hash: sealed files unchanged",
+   "ok": true,
+   "detail": "8 of 8 sealed files match results/freeze.json"
+  },
+  {
+   "name": "hash: baseline summary matches results/baseline-verdict.json",
+   "ok": true,
+   "detail": "baseline summary sha256 against the verdict record"
+  },
+  {
+   "name": "split imagenet-v2: sizes",
+   "ok": true,
+   "detail": "evaluation 1000, development 500, protocol 1000 and 500"
+  },
+  {
+   "name": "split imagenet-v2: no duplicates, slices disjoint",
+   "ok": true,
+   "detail": "0 paths in both slices"
+  },
+  {
+   "name": "split imagenet-v2: rank rule",
+   "ok": true,
+   "detail": "slices in ascending sha256('vit-sam-flatness-v1:<path>') order: True; every evaluation rank below every development rank: True"
+  },
+  {
+   "name": "split imagenet-v2: image files",
+   "ok": true,
+   "detail": "1500 of 1500 images present with the recorded sha256"
+  },
+  {
+   "name": "split imagenet-r: sizes",
+   "ok": true,
+   "detail": "evaluation 1000, development 1000, protocol 1000 and 1000"
+  },
+  {
+   "name": "split imagenet-r: no duplicates, slices disjoint",
+   "ok": true,
+   "detail": "0 paths in both slices"
+  },
+  {
+   "name": "split imagenet-r: rank rule",
+   "ok": true,
+   "detail": "slices in ascending sha256('vit-sam-flatness-v1:<path>') order: True; every evaluation rank below every development rank: True"
+  },
+  {
+   "name": "split imagenet-r: image files",
+   "ok": true,
+   "detail": "2000 of 2000 images present with the recorded sha256"
+  },
+  {
+   "name": "labels imagenet-v2: class folder is an index 0 to 999",
+   "ok": true,
+   "detail": "ImageNet-V2 format-val folders name the class index"
+  },
+  {
+   "name": "labels imagenet-v2: class clusters",
+   "ok": true,
+   "detail": "642 classes among the evaluation images, record says 642"
+  },
+  {
+   "name": "labels imagenet-r: 200 classes, every image inside them",
+   "ok": true,
+   "detail": "200 classes listed, 0 of 1000 evaluation images outside them"
+  },
+  {
+   "name": "identity: per-image arrays are 1,000 binary values",
+   "ok": true,
+   "detail": "8 arrays"
+  },
+  {
+   "name": "identity: model accuracies equal the means of their per-image arrays",
+   "ok": true,
+   "detail": "8 of 8 match"
+  },
+  {
+   "name": "primary: D recomputed from per-image arrays",
+   "ok": true,
+   "detail": "D = 0.4790 (47.9 points); summary 0.479, record 47.9 points"
+  },
+  {
+   "name": "primary: discordant images",
+   "ok": true,
+   "detail": "534 of 1,000 with d != 0; summary 534, record 534, floor 30"
+  },
+  {
+   "name": "secondary: random gap and mechanism estimates",
+   "ok": true,
+   "detail": "random gap 23.7 points, mechanism 24.2 points"
+  },
+  {
+   "name": "primary: per-image variance of d",
+   "ok": true,
+   "detail": "population 0.3196, sample 0.3199; record 0.32"
+  },
+  {
+   "name": "secondary: accuracy drops in the run record",
+   "ok": true,
+   "detail": "gradient: AugReg 56.8, SAM 8.9; random: AugReg 28.6, SAM 4.9"
+  },
+  {
+   "name": "secondary: top-1 values in the run record",
+   "ok": true,
+   "detail": "ImageNet-R 200-class top-1 is checked against the summary only; the run saved no per-image 200-class scores"
+  },
+  {
+   "name": "identity: per-image arrays align with the evaluation slice",
+   "ok": true,
+   "detail": "1000 per-image values, 1000 evaluation images"
+  },
+  {
+   "name": "bootstrap exact replay: primary",
+   "ok": true,
+   "detail": "seed 0: 44.3 to 51.5 points; summary 44.3 to 51.5; record [44.3, 51.5]"
+  },
+  {
+   "name": "bootstrap independent: primary",
+   "ok": true,
+   "detail": "own draws, seed 20261202: 44.4 to 51.5 points, tolerance 0.5 points per end"
+  },
+  {
+   "name": "primary: half-width and precision floor",
+   "ok": true,
+   "detail": "half-width 3.60 points against the 3.5-point floor; record says met = False"
+  },
+  {
+   "name": "decision rule",
+   "ok": true,
+   "detail": "summary verdict 'supported'; rule on the independent interval gives 'supported'"
+  },
+  {
+   "name": "bootstrap exact replay: random gap",
+   "ok": true,
+   "detail": "seed 0: 20.3 to 27.0 points; summary 20.3 to 27.0; record [20.3, 27.0]"
+  },
+  {
+   "name": "bootstrap independent: random gap",
+   "ok": true,
+   "detail": "own draws, seed 20261202: 20.2 to 27.1 points, tolerance 0.5 points per end"
+  },
+  {
+   "name": "bootstrap exact replay: mechanism",
+   "ok": true,
+   "detail": "seed 0: 20.5 to 28.0 points; summary 20.5 to 28.0; record [20.5, 28.0]"
+  },
+  {
+   "name": "bootstrap independent: mechanism",
+   "ok": true,
+   "detail": "own draws, seed 20261202: 20.5 to 28.0 points, tolerance 0.5 points per end"
+  },
+  {
+   "name": "mechanism split rule",
+   "ok": true,
+   "detail": "split shown only if the interval is above 0: lower end 20.5 points"
+  },
+  {
+   "name": "alpha rule: smallest alpha with a mean calibration drop of 10 points",
+   "ok": true,
+   "detail": "gradient: 5 alphas tried, chosen 0.02, mean drop 28.0 points; random: 6 alphas tried, chosen 0.5, mean drop 11.5 points"
+  },
+  {
+   "name": "identity: progress lines agree with the summary",
+   "ok": true,
+   "detail": "2 model lines"
+  },
+  {
+   "name": "baseline: counts, Wilson intervals and pass flags",
+   "ok": true,
+   "detail": "6 of 6 rows match (z 1.95996)"
+  },
+  {
+   "name": "baseline: V2 ordering B/16 over B/32",
+   "ok": true,
+   "detail": "difference 6.4 points, 52 discordant of 500; record 0.064, 52"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: per-image V2 arrays reversed jointly",
+   "rejected": true,
+   "rejected_without_hash_checks": true,
+   "failed_checks": [
+    "hash: run outputs match results/extension-run.json",
+    "bootstrap exact replay: primary",
+    "bootstrap exact replay: random gap",
+    "bootstrap exact replay: mechanism"
+   ]
+  },
+  {
+   "name": "reorder: two adjacent evaluation images of different classes swapped in the data record",
+   "rejected": true,
+   "rejected_without_hash_checks": true,
+   "failed_checks": [
+    "split imagenet-v2: rank rule",
+    "bootstrap exact replay: primary",
+    "bootstrap exact replay: random gap"
+   ]
+  },
+  {
+   "name": "score change: one SAM-B/16 per-image correctness flipped",
+   "rejected": true,
+   "rejected_without_hash_checks": true,
+   "failed_checks": [
+    "hash: run outputs match results/extension-run.json",
+    "identity: model accuracies equal the means of their per-image arrays",
+    "primary: D recomputed from per-image arrays",
+    "primary: discordant images",
+    "secondary: random gap and mechanism estimates",
+    "secondary: accuracy drops in the run record",
+    "bootstrap exact replay: primary",
+    "bootstrap exact replay: mechanism"
+   ]
+  },
+  {
+   "name": "score change: reported D raised by 1 point",
+   "rejected": true,
+   "rejected_without_hash_checks": true,
+   "failed_checks": [
+    "hash: run outputs match results/extension-run.json",
+    "primary: D recomputed from per-image arrays"
+   ]
+  },
+  {
+   "name": "membership change: first evaluation and first development V2 images exchanged",
+   "rejected": true,
+   "rejected_without_hash_checks": true,
+   "failed_checks": [
+    "split imagenet-v2: rank rule",
+    "labels imagenet-v2: class clusters",
+    "bootstrap exact replay: primary",
+    "bootstrap exact replay: random gap",
+    "bootstrap exact replay: mechanism"
+   ]
+  },
+  {
+   "name": "membership change: last V2 evaluation image removed",
+   "rejected": true,
+   "rejected_without_hash_checks": true,
+   "failed_checks": [
+    "split imagenet-v2: sizes",
+    "labels imagenet-v2: class clusters",
+    "identity: per-image arrays align with the evaluation slice"
+   ]
+  },
+  {
+   "name": "label flip: one V2 evaluation image moved to another class folder",
+   "rejected": true,
+   "rejected_without_hash_checks": true,
+   "failed_checks": [
+    "split imagenet-v2: rank rule",
+    "split imagenet-v2: image files",
+    "bootstrap exact replay: primary",
+    "bootstrap exact replay: random gap",
+    "bootstrap exact replay: mechanism"
+   ]
+  },
+  {
+   "name": "label flip: one ImageNet-R evaluation image given another of the 200 classes",
+   "rejected": true,
+   "rejected_without_hash_checks": true,
+   "failed_checks": [
+    "split imagenet-r: rank rule",
+    "split imagenet-r: image files"
+   ]
+  },
+  {
+   "name": "alpha change: gradient alpha set to the previous grid step",
+   "rejected": true,
+   "rejected_without_hash_checks": true,
+   "failed_checks": [
+    "hash: run outputs match results/extension-run.json",
+    "alpha rule: smallest alpha with a mean calibration drop of 10 points"
+   ]
+  }
+ ],
+ "recomputed": {
+  "v2_evaluation_classes": 642,
+  "primary_endpoint": 0.479,
+  "primary_endpoint_points": 47.9,
+  "discordant_images": 534,
+  "random_gap": 0.237,
+  "mechanism": 0.242,
+  "variance_of_d_population": 0.31955900000000004,
+  "variance_of_d_sample": 0.3198788788788789,
+  "primary_ci95_independent": [
+   0.4436757169203851,
+   0.5146913552655105
+  ],
+  "primary_ci95_exact_replay": [
+   0.4425742574257426,
+   0.5146026571968693
+  ],
+  "random_gap_ci95_independent": [
+   0.2022934644468621,
+   0.2707931922681285
+  ],
+  "mechanism_ci95_independent": [
+   0.20538186520987137,
+   0.2800398653864711
+  ],
+  "baseline_v2_ordering_points": 6.4
+ },
+ "limits": [
+  "The archives are not kept, so the evaluation cohort is checked against the rank rule within the kept images only (1,500 V2 and 2,000 ImageNet-R files), not against all 10,000 and 30,000 archive members.",
+  "No predictions or logits were saved, so correctness is taken as recorded; the ImageNet-R 200-class top-1 is checked against the summary only.",
+  "The exact bootstrap replay uses the draw layout read from the sealed runner's source; the independent bootstrap does not."
+ ]
+}

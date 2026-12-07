@@ -1,0 +1,16 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["vit-sam-step-prefs"],
+  "steps": [
+    {"name": "choose the random step", "actions": [{"click": "[data-condition=random]"}], "expect": [{"text": ["#plate-caption", "Random step: AugReg-B/16 falls from 65.3% to 36.7%"]}]},
+    {"name": "pick the tarantula case", "actions": [{"click": "[data-case='8b141898f4f367989483822ee665c29dca059b0b']"}], "expect": [{"text": ["#case-title", "tarantula"]}]},
+    {"name": "open methods and limits", "actions": [{"click": ".more details:first-of-type summary"}], "expect": [{"visible": ".more details[open] .detail-body"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "colorSchemes": ["dark"],
+  "minTabStops": 8
+}

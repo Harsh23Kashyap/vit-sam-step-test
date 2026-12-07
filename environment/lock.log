@@ -1,0 +1,4 @@
+Using CPython 3.12.13
+Resolved 53 packages in 1.10s
+uv lock --python 3.12 > lock.log 2>&1  0.09s user 0.11s system 17% cpu 1.145 total
+exit 0

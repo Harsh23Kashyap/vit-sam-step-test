@@ -1,0 +1,7 @@
+V2 ordering, dev n=500: SE 1.97 pts, power 0.97
+R ordering, dev n=1000: SE 1.22 pts, power 0.50
+V2 B/16: 95% half-width 4.11 pts, +1.5 allowance -> 5.61
+V2 B/32: 95% half-width 4.29 pts, +1.5 allowance -> 5.79
+R B/16: 95% half-width 2.73 pts, +1.5 allowance -> 4.23
+R B/32: 95% half-width 2.65 pts, +1.5 allowance -> 4.15
+primary: SE 1.73, half-width 3.39, MDE80 4.85, n for half-width 3.5: 941

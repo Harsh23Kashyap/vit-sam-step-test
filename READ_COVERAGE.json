@@ -1,0 +1,65 @@
+{
+  "paper": {
+    "title": "When Vision Transformers Outperform ResNets without Pre-training or Strong Data Augmentations",
+    "version": "arXiv v3 (13 Mar 2022), ICLR 2022 spotlight",
+    "url": "https://arxiv.org/abs/2106.01548v3",
+    "pdf_sha256": "dbb982bdfbef0946070359f737663a96af81b869574cb894eefb730422bfa2c7"
+  },
+  "depth": "express",
+  "pages_total": 20,
+  "pages_read": 7,
+  "pages_skimmed": 13,
+  "pages_read_list": [1, 2, 3, 4, 5, 6, 9],
+  "pages_skimmed_list": [7, 8, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+  "sections_read": [
+    "Abstract",
+    "1 Introduction",
+    "2 Background and Related Work",
+    "3 ViTs and MLP-Mixers Converge at Sharp Local Minima",
+    "4 A Principled Optimizer for Convolution-Free Architectures (intro)",
+    "4.1 SAM: Overview",
+    "4.2 Sharpness-aware optimization improves ViTs and MLP-Mixers",
+    "4.3 ViTs outperform ResNets without pre-training or strong augmentations",
+    "4.5 SAM vs. strong augmentations (the part on page 9)",
+    "5 Ablation Studies (intro) and 5.1 When scaling the training set size",
+    "6 Conclusions and Limitations"
+  ],
+  "sections_skimmed": [
+    "4.4 Intrinsic changes after SAM (page 7)",
+    "4.5 SAM vs. strong augmentations (the part on page 8)",
+    "Ethics, Acknowledgement and Reproducibility statements (page 10, read in the LaTeX)",
+    "References (pages 10 to 14)",
+    "Appendices (pages 15 to 20), searched for evaluation resolution and preprocessing only"
+  ],
+  "figures_total": 5,
+  "tables_total": 14,
+  "figures_inspected": [
+    "Figure 1 (page 3, rendered as image)",
+    "Table 1 (page 3, rendered as image and read in the LaTeX)",
+    "Table 2 (page 6, rendered as image and read in the LaTeX)",
+    "Table 3 (page 6, rendered as image and read in the LaTeX)"
+  ],
+  "code": {
+    "repo": "https://github.com/huggingface/pytorch-image-models",
+    "commit": "tag v1.0.31 (ref 43b549bfe9d680bc94284cfd0b611152d18e97d7)",
+    "license": "Apache-2.0",
+    "files_read": [
+      {"path": "timm/models/vision_transformer.py", "lines": 21, "ranges": "2030-2044 (_cfg defaults), 2205-2210 (sam_in1k entries)"}
+    ],
+    "other_read": [
+      {"path": "https://github.com/google-research/vision_transformer README.md at 64801f1b3b367b3611cc27a3d45cc22870a36fb3", "lines": 6, "what": "lines naming the gs://vit_models/sam checkpoints"}
+    ]
+  },
+  "excluded": [
+    {"path": "google-research/vision_transformer JAX training and evaluation code", "reason": "training is out of scope; the reproduction evaluates released checkpoints through timm"},
+    {"path": "timm data transforms and checkpoint loading code", "reason": "read at the execution stage, when the evaluation script is written"},
+    {"path": "Appendices B to H (pages 15 to 20)", "reason": "express depth; the adversarial, contrastive and transfer results are not reproduced"}
+  ],
+  "open_questions": [
+    "The paper says Inception-style preprocessing at resolution 224, but the pages read do not give the evaluation resize and crop. timm's config for these checkpoints uses crop_pct 0.9, bicubic interpolation, and mean and std 0.5. Does this match the paper's evaluation?",
+    "Section 4.3 says ViT-B/16-SAM reaches 56.6% on ImageNet-C, while Tables 1 and 2 give 56.5%.",
+    "The pages read do not say which ImageNet-V2 test set (MatchedFrequency, Threshold0.7 or TopImages) Table 2 uses.",
+    "The pages read do not say whether ImageNet-R predictions were restricted to its 200 classes or taken over all 1,000 ImageNet classes.",
+    "Are the timm sam_in1k safetensors numerically identical to the gs://vit_models/sam .npz files? The timm config points to the .npz URLs, but the conversion was not checked."
+  ]
+}

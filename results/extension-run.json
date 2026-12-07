@@ -1,0 +1,112 @@
+{
+ "ran": true,
+ "command": "environment/.venv/bin/python scripts/run.py extension eval1",
+ "launcher": "scripts/stage9_chain.sh, from the package root, after the baseline verdict passed (results/baseline-verdict.json). Its log, results/stage9-chain.log, opens with a 'queued' line, consistent with one prt heavy slot; prt heavy keeps no log of the command it ran.",
+ "started": "2026-12-02T06:46:06+0530",
+ "finished": "2026-12-02T06:56:40+0530",
+ "exit_code": 0,
+ "seconds": 633.699,
+ "outputs": [
+  "results/runs/extension-eval1/summary.json",
+  "results/runs/extension-eval1/progress.jsonl",
+  "results/runs/extension-eval1/receipt.json.gz"
+ ],
+ "output_sha256": {
+  "results/runs/extension-eval1/summary.json": "2070b79d1accc6140427747d132fe2ebf42dda05e0de82f468c432601c8b937b",
+  "results/runs/extension-eval1/progress.jsonl": "8b0d28e69bd5a705f13c5b12a93d24ab08da418615d68772888d191f79e95995",
+  "results/runs/extension-eval1/receipt.json.gz": "35f508d2ed8e74906765230394aa4c2b5be5c701f95d7cac3ed5a1dd6fc46a50"
+ },
+ "receipts": 1,
+ "seal": {
+  "record": "results/freeze.json",
+  "sealed_at": "2026-12-02T05:39:55+0530",
+  "runner_guard": "scripts/run.py refuses to start if a sealed file changed; the run started and exited 0",
+  "checked_when_this_record_was_written": "0 changed of 8 sealed files"
+ },
+ "primary": {
+  "endpoint": "D in points on the 1,000 ImageNet-V2 evaluation images: AugReg-B/16 drop along its gradient direction minus SAM-B/16 drop along its gradient direction",
+  "estimate_points": 47.9,
+  "ci95_class_bootstrap_points": [
+   44.3,
+   51.5
+  ],
+  "half_width_points": 3.6,
+  "planned_precision_floor_points": 3.5,
+  "precision_floor_met": false,
+  "per_image_variance_of_d": 0.32,
+  "assumed_variance_of_d": 0.3,
+  "discordant_images": 534,
+  "discordant_floor": 30,
+  "n_images": 1000,
+  "n_class_clusters": 642,
+  "target": "95% interval above 0",
+  "target_met": true,
+  "verdict": "supported: SAM loses less accuracy along the gradient direction"
+ },
+ "drops_points": {
+  "gradient": {
+   "augreg_b16": 56.8,
+   "sam_b16": 8.9
+  },
+  "random": {
+   "augreg_b16": 28.6,
+   "sam_b16": 4.9
+  }
+ },
+ "alphas": {
+  "gradient": {
+   "alpha": 0.02,
+   "note": "target reached"
+  },
+  "random": {
+   "alpha": 0.5,
+   "note": "target reached"
+  }
+ },
+ "calibration_drops_at_chosen_alpha_points": {
+  "gradient": {
+   "augreg_b16": 51.0,
+   "sam_b16": 5.0,
+   "mean": 28.0,
+   "mean_at_previous_grid_step_0.01": 9.5
+  },
+  "random": {
+   "augreg_b16": 20.0,
+   "sam_b16": 3.0,
+   "mean": 11.5,
+   "mean_at_previous_grid_step_0.2": 1.5
+  }
+ },
+ "random_gap_points": {
+  "estimate": 23.7,
+  "ci95": [
+   20.3,
+   27.0
+  ]
+ },
+ "mechanism_points": {
+  "estimate": 24.2,
+  "ci95": [
+   20.5,
+   28.0
+  ],
+  "split_shown": true
+ },
+ "secondary_top1_percent": {
+  "augreg_b16": {
+   "v2_clean": 65.3,
+   "imagenet_r_1000_way": 29.1,
+   "imagenet_r_200_class": 40.3
+  },
+  "sam_b16": {
+   "v2_clean": 66.2,
+   "imagenet_r_1000_way": 28.1,
+   "imagenet_r_200_class": 41.3
+  }
+ },
+ "consistency_check": "D, the random gap, the mechanism gap, their intervals and the discordant count were recomputed from the per_image arrays in summary.json and the V2 evaluation labels in results/data-imagenet-v2.json with plain numpy (no producer module): exact match. This is not a validation record.",
+ "record_written": "2026-12-02 by stage 9. The run was made by the execute stage, which stopped before writing this record; no new evaluation run was started.",
+ "unrun": [
+  "clean rerun: PKG=$(pwd); (cd ../../toolkit && python3 -m prt heavy -- \"$PKG/environment/.venv/bin/python\" \"$PKG/scripts/run.py\" extension rerun1)"
+ ]
+}

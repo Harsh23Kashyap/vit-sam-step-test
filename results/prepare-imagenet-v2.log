@@ -1,0 +1,20 @@
+start 2026-12-02T05:46:24+0530
+Traceback (most recent call last):
+  File "./scripts/prepare_data.py", line 85, in <module>
+    main(sys.argv[1])
+  File "./scripts/prepare_data.py", line 50, in main
+    with tarfile.open(fileobj=reader, mode=spec["mode"]) as tf:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/tarfile.py", line 1886, in open
+    stream = _Stream(name, filemode, comptype, fileobj, bufsize,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/tarfile.py", line 377, in __init__
+    self._init_read_gz()
+  File "~/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/tarfile.py", line 484, in _init_read_gz
+    raise ReadError("not a gzip file")
+tarfile.ReadError: not a gzip file
+real 16.44
+user 0.21
+sys 0.11
+exit 1
+end 2026-12-02T05:46:40+0530

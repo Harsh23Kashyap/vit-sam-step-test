@@ -1,0 +1,7 @@
+start 2026-12-02T05:49:31+0530
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+sam_b16 346284714 994a962890d6756efdc09d15c9167636d8dd84ca4738a1c9e8246c09a2febede match 42.1 s
+augreg_b16 346284714 678a1ce471be7da9822fe2508497a5bcf6da4c6802053151b232ba88a42c21a2 match 40.3 s
+sam_b32 352911016 debfd8f458b93ec1cc110cbef03bc5748b8f811cd63cc72aa4f2af375632af60 match 40.5 s
+exit 0
+end 2026-12-02T05:51:35+0530

@@ -1,0 +1,15 @@
+source: results/runs/baseline-dev1/summary.json sha256 e683c3dd6a8cf85f416253d5820ffb42dbf6089b440ce13912995674a2a568eb
+sam_b16 imagenet-v2: 331/500, Wilson (0.6194, 0.7021), matches verdict file: True
+sam_b16 imagenet-r 1000-way: 283/1000, Wilson (0.256, 0.3117), matches verdict file: True
+sam_b16 imagenet-r 200-class: 416/1000, Wilson (0.3858, 0.4468), matches verdict file: True
+sam_b32 imagenet-v2: 299/500, Wilson (0.5544, 0.6401), matches verdict file: True
+sam_b32 imagenet-r 1000-way: 250/1000, Wilson (0.2242, 0.2778), matches verdict file: True
+sam_b32 imagenet-r 200-class: 362/1000, Wilson (0.3328, 0.3923), matches verdict file: True
+imagenet-v2 ordering, dev n=500: discordant 0.104, difference 6.4 pts, SE 1.41 pts, power for the reported 7.5-pt gap 1.00
+imagenet-r ordering, dev n=1000: discordant 0.095, difference 3.3 pts, SE 0.97 pts, power for the reported 2.4-pt gap 0.70
+primary endpoint: Var(d) not measurable from this baseline (no perturbed pass); the 3.5-pt half-width floor holds at n=1000 if Var(d) <= 0.319
+  bound, if perturbation only removes correct answers, drops 0.10 and 0.10: Var(d) 0.180 if independent, at most 0.200
+  bound, if perturbation only removes correct answers, drops 0.15 and 0.05: Var(d) 0.175 if independent, at most 0.190
+  bound, if perturbation only removes correct answers, drops 0.16 and 0.16: Var(d) 0.269 if independent, at most 0.320
+  bound, if perturbation only removes correct answers, drops 0.20 and 0.20: Var(d) 0.320 if independent, at most 0.400
+verdict recomputation mismatches: 0

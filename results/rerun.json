@@ -1,0 +1,57 @@
+{
+ "label": "clean rerun",
+ "environment": "the locked environment/.venv (uv.lock, no rebuild); PYTHONDONTWRITEBYTECODE=1, python -B, PYTHONPYCACHEPREFIX set to an empty path so no existing bytecode is read, HF_HUB_OFFLINE=1",
+ "commands": [
+  "PKG=$(pwd); (cd ../../toolkit && python3 -m prt heavy -- /usr/bin/env PYTHONDONTWRITEBYTECODE=1 PYTHONPYCACHEPREFIX=\"$PKG/results/runs/.no-pycache-rerun1\" HF_HUB_OFFLINE=1 \"$PKG/environment/.venv/bin/python\" -B \"$PKG/scripts/run.py\" extension rerun1)",
+  "python3 validate/compare_rerun.py extension-rerun1"
+ ],
+ "first_run": "results/runs/extension-eval1",
+ "rerun": "results/runs/extension-rerun1",
+ "compared": [
+  "alphas.gradient.alpha",
+  "alphas.gradient.note",
+  "alphas.random.alpha",
+  "alphas.random.note",
+  "mechanism.ci_high",
+  "mechanism.ci_low",
+  "mechanism.estimate",
+  "mechanism.split_shown",
+  "models.augreg_b16.r_correct_1000",
+  "models.augreg_b16.r_top1_1000",
+  "models.augreg_b16.r_top1_masked",
+  "models.augreg_b16.v2_clean",
+  "models.augreg_b16.v2_gradient",
+  "models.augreg_b16.v2_random",
+  "models.sam_b16.r_correct_1000",
+  "models.sam_b16.r_top1_1000",
+  "models.sam_b16.r_top1_masked",
+  "models.sam_b16.v2_clean",
+  "models.sam_b16.v2_gradient",
+  "models.sam_b16.v2_random",
+  "per_image.augreg_b16.clean",
+  "per_image.augreg_b16.gradient",
+  "per_image.augreg_b16.random",
+  "per_image.sam_b16.clean",
+  "per_image.sam_b16.gradient",
+  "per_image.sam_b16.random",
+  "primary.ci_high",
+  "primary.ci_low",
+  "primary.discordant",
+  "primary.estimate",
+  "primary.verdict",
+  "random_gap.ci_high",
+  "random_gap.ci_low",
+  "random_gap.estimate"
+ ],
+ "excluded_fields": [
+  "seconds",
+  "progress.jsonl t",
+  "receipt seconds and timestamps"
+ ],
+ "tolerances": {
+  "primary.estimate": 0.001,
+  "every other compared field": "exact"
+ },
+ "matched": true,
+ "differences": []
+}

@@ -1,0 +1,5 @@
+launch 2026-12-02T07:36:54+0530 wrapper pid 16379 (detached; queued through prt heavy)
+{"run_dir": "./results/runs/extension-rerun1", "returncode": 0, "seconds": 247.342}
+exit 0 end 2026-12-02T07:41:11+0530
+{"matched": true, "compared": 34, "differences": 0}
+compare exit 0 end 2026-12-02T07:41:11+0530

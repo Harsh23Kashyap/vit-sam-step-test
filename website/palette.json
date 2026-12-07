@@ -1,0 +1,172 @@
+{
+ "pairs": [
+  {
+   "name": "light text on page",
+   "fg": "#1d2228",
+   "bg": "#f3f4f5",
+   "kind": "text"
+  },
+  {
+   "name": "light text2 on page",
+   "fg": "#444c55",
+   "bg": "#f3f4f5",
+   "kind": "text"
+  },
+  {
+   "name": "light muted on page",
+   "fg": "#59626c",
+   "bg": "#f3f4f5",
+   "kind": "text"
+  },
+  {
+   "name": "light rust on page",
+   "fg": "#815e56",
+   "bg": "#f3f4f5",
+   "kind": "text"
+  },
+  {
+   "name": "light focus ring on page",
+   "fg": "#1d2228",
+   "bg": "#f3f4f5",
+   "kind": "ui"
+  },
+  {
+   "name": "light text on raised",
+   "fg": "#1d2228",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "light text2 on raised",
+   "fg": "#444c55",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "light muted on raised",
+   "fg": "#59626c",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "light rust on raised",
+   "fg": "#815e56",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "light focus ring on raised",
+   "fg": "#1d2228",
+   "bg": "#ffffff",
+   "kind": "ui"
+  },
+  {
+   "name": "light held tile on plate",
+   "fg": "#3f5568",
+   "bg": "#ffffff",
+   "kind": "ui"
+  },
+  {
+   "name": "light rust tile on plate",
+   "fg": "#815e56",
+   "bg": "#ffffff",
+   "kind": "ui"
+  },
+  {
+   "name": "light hollow tile on plate",
+   "fg": "#7d8790",
+   "bg": "#ffffff",
+   "kind": "ui"
+  },
+  {
+   "name": "light pressed button text",
+   "fg": "#ffffff",
+   "bg": "#1d2228",
+   "kind": "text"
+  },
+  {
+   "name": "dark text on page",
+   "fg": "#e6e9ec",
+   "bg": "#15181b",
+   "kind": "text"
+  },
+  {
+   "name": "dark text2 on page",
+   "fg": "#bcc3ca",
+   "bg": "#15181b",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on page",
+   "fg": "#9ba4ad",
+   "bg": "#15181b",
+   "kind": "text"
+  },
+  {
+   "name": "dark rust on page",
+   "fg": "#c99d92",
+   "bg": "#15181b",
+   "kind": "text"
+  },
+  {
+   "name": "dark focus ring on page",
+   "fg": "#e6e9ec",
+   "bg": "#15181b",
+   "kind": "ui"
+  },
+  {
+   "name": "dark text on raised",
+   "fg": "#e6e9ec",
+   "bg": "#1d2125",
+   "kind": "text"
+  },
+  {
+   "name": "dark text2 on raised",
+   "fg": "#bcc3ca",
+   "bg": "#1d2125",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on raised",
+   "fg": "#9ba4ad",
+   "bg": "#1d2125",
+   "kind": "text"
+  },
+  {
+   "name": "dark rust on raised",
+   "fg": "#c99d92",
+   "bg": "#1d2125",
+   "kind": "text"
+  },
+  {
+   "name": "dark focus ring on raised",
+   "fg": "#e6e9ec",
+   "bg": "#1d2125",
+   "kind": "ui"
+  },
+  {
+   "name": "dark held tile on plate",
+   "fg": "#a8b9c9",
+   "bg": "#1d2125",
+   "kind": "ui"
+  },
+  {
+   "name": "dark rust tile on plate",
+   "fg": "#c99d92",
+   "bg": "#1d2125",
+   "kind": "ui"
+  },
+  {
+   "name": "dark hollow tile on plate",
+   "fg": "#737d87",
+   "bg": "#1d2125",
+   "kind": "ui"
+  },
+  {
+   "name": "dark pressed button text",
+   "fg": "#1d2125",
+   "bg": "#e6e9ec",
+   "kind": "text"
+  }
+ ]
+}
