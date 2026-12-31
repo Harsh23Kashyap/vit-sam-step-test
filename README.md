@@ -2,6 +2,9 @@
 
 An independent study of Chen, Hsieh and Gong, "When Vision Transformers Outperform ResNets without Pre-training or Strong Data Augmentations" (ICLR 2022, arXiv 2106.01548v3); not affiliated with or endorsed by its authors.
 
+- [Live study and interactive explorer](https://harsh23kashyap.github.io/vit-sam-step-test/)
+- [GitHub repository](https://github.com/Harsh23Kashyap/vit-sam-step-test)
+
 Built by Harsh Kashyap.
 
 ## What this is
