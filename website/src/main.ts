@@ -118,11 +118,13 @@ function render(data: Study): void {
     <div class="hero-text">
       <p class="eyebrow">A replication and extension of an ICLR paper on vision transformers and SAM</p>
       <h1>How does ViT accuracy change after a step in weight space?</h1>
-      <p class="paper-line">The paper's Section 5 table gives an augmented ViT-B/16 a dominant Hessian eigenvalue of 1659.3 and the SAM one 20.9, yet a similar training loss under Gaussian weight noise, 1.23 against 0.96.</p>
-      <p class="finding">On ${f.images} held-out ImageNet-V2 images, one step along each model's own loss gradient cut AugReg-B/16 by ${f.drop.augreg.gradient} points of top-1 and SAM-B/16 by ${f.drop.sam.gradient}. The gap is <strong class="key">${f.gap.gradient} points</strong> (95% interval 44.3 to 51.5).</p>
-      <p class="verdict">Filed as inconclusive: the interval's half-width is 3.6 points, wider than the 3.5-point precision floor set before the run. The sealed decision rule alone returns supported.</p>
-      <p class="control">Control, same images: a random step gives a gap of ${f.gap.random} points (95% interval 20.3 to 27.0).</p>
-      <p><a class="action" href="#bench">Inspect every image on the load bench</a></p>
+      <p class="finding">On ${f.images} held-out images, a gradient step lowered top-1 accuracy by <strong>${f.drop.augreg.gradient} points</strong> for AugReg-B/16 and <strong>${f.drop.sam.gradient} points</strong> for SAM-B/16. The result missed the study’s preset precision requirement.</p>
+      <p><a class="action" href="#bench">Compare predictions on saved images</a></p>
+      <details>
+        <summary>See the confidence interval and random-step control</summary>
+        <p>The difference in drops was ${f.gap.gradient} points (95% interval 44.3 to 51.5). The half-width was 3.6 points, above the 3.5-point limit set before the run.</p>
+        <p>For a random step on the same images, the difference was ${f.gap.random} points (95% interval 20.3 to 27.0).</p>
+      </details>
     </div>
     <aside class="sheet saved" aria-labelledby="saved-title">
       <p class="sheet-label">Saved case, the first held-out image where the gradient step broke AugReg-B/16 and SAM-B/16 held</p>
