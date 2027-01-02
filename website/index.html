@@ -6,10 +6,15 @@
   <meta name="color-scheme" content="light dark">
   <title>A weight-step test of SAM and AugReg ViT-B/16</title>
   <meta name="description" content="One step along the loss gradient, and one random step, applied to a SAM-trained and an AugReg-trained ViT-B/16, scored on the same held-out ImageNet-V2 images.">
+<style>
+  #study-loading-title { overflow-wrap: anywhere; }
+  body:has(#app:not([hidden])) #study-loading-title { display: none; }
+</style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <main id="main" tabindex="-1">
+    <h1 id="study-loading-title">A weight-step test of SAM and AugReg ViT-B/16</h1>
     <p id="status" class="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
     <div id="error" class="error" hidden>
       <p>The saved image comparisons didn’t load. Check your connection, then retry.</p>
